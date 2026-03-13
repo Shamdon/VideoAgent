@@ -73,7 +73,7 @@ pycparser==2.20
 pycwt==0.3.0a22
 Pygments==2.7.3
 PyInstaller==3.6
-PyJWT==1.7.1
+PyJWT==2.12.0
 pyloudnorm==0.1.0
 pyparsing==2.4.7
 pypinyin==0.39.0
