@@ -18,7 +18,7 @@ dependencies = [
   "funasr==1.1.5",
   "modelscope==1.17.1",
   "conformer==0.3.2",
-  "diffusers==0.29.0",
+  "diffusers==0.38.0",
   "gdown==5.1.0",
   "gradio==5.4.0",
   "grpcio-tools==1.48.2",
