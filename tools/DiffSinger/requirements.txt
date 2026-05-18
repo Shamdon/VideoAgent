@@ -24,7 +24,7 @@ jieba
 einops
 chardet
 pretty-midi==0.2.9
-pytorch-lightning==0.7.1
+pytorch-lightning==2.6.1
 h5py==3.1.0
 pypinyin==0.39.0
 g2pM==0.1.2.5
