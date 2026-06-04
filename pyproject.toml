@@ -16,7 +16,7 @@ dependencies = [
   "click==8.1.8",
   "faster-whisper==1.1.1",
   "funasr==1.1.5",
-  "modelscope==1.17.1",
+  "modelscope==1.27.0",
   "conformer==0.3.2",
   "diffusers==0.29.0",
   "gdown==5.1.0",
