@@ -103,7 +103,7 @@ tensorboardX==2.1
 TextGrid==1.5
 threadpoolctl==2.1.0
 toolz==0.11.1
-torch==1.6.0
+torch==2.8.0
 torchaudio==0.6.0
 torchvision==0.7.0
 tqdm==4.54.1
